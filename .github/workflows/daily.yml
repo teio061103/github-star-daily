@@ -1,0 +1,59 @@
+name: daily-github-hot
+
+on:
+  schedule:
+    - cron: '0 1 * * *'   # UTC 01:00 = 北京 09:00
+  workflow_dispatch:
+    inputs:
+      date:
+        description: '期号日期（如 2027-01-02），留空=今天(UTC+8)'
+        required: false
+      force:
+        description: '当天已存在也重新抓取'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-github-hot
+  cancel-in-progress: false
+
+jobs:
+  collect-and-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 采集并重建页面
+        env:
+          PYTHONIOENCODING: utf-8
+          INPUT_DATE: ${{ inputs.date }}
+          INPUT_FORCE: ${{ inputs.force }}
+        run: |
+          ARGS=""
+          if [ -n "$INPUT_DATE" ]; then ARGS="$ARGS --date $INPUT_DATE"; fi
+          if [ "$INPUT_FORCE" = "true" ]; then ARGS="$ARGS --force"; fi
+          python -m collector.run $ARGS
+
+      - name: 提交数据与页面
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data site
+          if git diff --cached --quiet; then echo "无变化"; else
+            git commit -m "data: $(TZ=Asia/Shanghai date +%F)"
+            git push
+          fi
+
+      - name: 部署到 Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler@4 pages deploy site --project-name=github-star-daily --branch=main

@@ -1,0 +1,610 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T16:38:50+08:00",
+ "source": "github-trending",
+ "boards": {
+  "daily": {
+   "label": "今日热门",
+   "items": [
+    {
+     "repo": "cursor/plugins",
+     "url": "https://github.com/cursor/plugins",
+     "stars_added": 1946,
+     "stars": 34075,
+     "forks": 3633,
+     "lang": "TypeScript",
+     "desc": "Cursor plugin specification and official plugins",
+     "sources": [
+      "TypeScript"
+     ]
+    },
+    {
+     "repo": "physicsdolphin/nv-uefi-unlocker",
+     "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+     "stars_added": 1774,
+     "stars": 8183,
+     "forks": 573,
+     "lang": "Rust",
+     "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+     "sources": [
+      "all",
+      "Rust"
+     ]
+    },
+    {
+     "repo": "mattpocock/skills",
+     "url": "https://github.com/mattpocock/skills",
+     "stars_added": 1489,
+     "stars": 363901,
+     "forks": 30781,
+     "lang": "Shell",
+     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+     "sources": [
+      "all",
+      "Shell"
+     ]
+    },
+    {
+     "repo": "BaaRai/ARTEX",
+     "url": "https://github.com/BaaRai/ARTEX",
+     "stars_added": 1420,
+     "stars": 61227,
+     "forks": 22102,
+     "lang": "Go",
+     "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+     "sources": [
+      "Go"
+     ]
+    },
+    {
+     "repo": "morluto/rea",
+     "url": "https://github.com/morluto/rea",
+     "stars_added": 1416,
+     "stars": 518652,
+     "forks": 122452,
+     "lang": "TypeScript",
+     "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+     "sources": [
+      "TypeScript"
+     ]
+    },
+    {
+     "repo": "BitterSecurity/Decepticon",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "stars_added": 1413,
+     "stars": 33410,
+     "forks": 5909,
+     "lang": "Python",
+     "desc": "Autonomous Hacking Agent for Red Team",
+     "sources": [
+      "Python"
+     ]
+    },
+    {
+     "repo": "0x0funky/agent-sprite-forge",
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "stars_added": 1260,
+     "stars": 16251,
+     "forks": 1319,
+     "lang": "Python",
+     "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+     "sources": [
+      "all",
+      "Python"
+     ]
+    },
+    {
+     "repo": "firecrawl/firecrawl",
+     "url": "https://github.com/firecrawl/firecrawl",
+     "stars_added": 1189,
+     "stars": 227634,
+     "forks": 11877,
+     "lang": "TypeScript",
+     "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+     "sources": [
+      "all",
+      "TypeScript"
+     ]
+    },
+    {
+     "repo": "opendatalab/MinerU",
+     "url": "https://github.com/opendatalab/MinerU",
+     "stars_added": 968,
+     "stars": 90794,
+     "forks": 7289,
+     "lang": "Python",
+     "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+     "sources": [
+      "all",
+      "Python"
+     ]
+    },
+    {
+     "repo": "pbakaus/impeccable",
+     "url": "https://github.com/pbakaus/impeccable",
+     "stars_added": 937,
+     "stars": 134806,
+     "forks": 8267,
+     "lang": "Rust",
+     "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+     "sources": [
+      "Rust"
+     ]
+    },
+    {
+     "repo": "OpenBMB/VoxCPM",
+     "url": "https://github.com/OpenBMB/VoxCPM",
+     "stars_added": 683,
+     "stars": 47163,
+     "forks": 5327,
+     "lang": "Python",
+     "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+     "sources": [
+      "Python"
+     ]
+    },
+    {
+     "repo": "NousResearch/hermes-agent",
+     "url": "https://github.com/NousResearch/hermes-agent",
+     "stars_added": 619,
+     "stars": 278638,
+     "forks": 64069,
+     "lang": "Python",
+     "desc": "The agent that grows with you",
+     "sources": [
+      "Python"
+     ]
+    },
+    {
+     "repo": "coreyhaines31/marketingskills",
+     "url": "https://github.com/coreyhaines31/marketingskills",
+     "stars_added": 568,
+     "stars": 70445,
+     "forks": 10546,
+     "lang": "JavaScript",
+     "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+     "sources": [
+      "JavaScript"
+     ]
+    },
+    {
+     "repo": "obra/superpowers",
+     "url": "https://github.com/obra/superpowers",
+     "stars_added": 528,
+     "stars": 346683,
+     "forks": 30724,
+     "lang": "Shell",
+     "desc": "An agentic skills framework & software development methodology that works.",
+     "sources": [
+      "Shell"
+     ]
+    },
+    {
+     "repo": "HeyPuter/everything",
+     "url": "https://github.com/HeyPuter/everything",
+     "stars_added": 513,
+     "stars": 19385,
+     "forks": 1840,
+     "lang": "JavaScript",
+     "desc": "We're rebuilding and open-sourcing the world’s software from scratch.",
+     "sources": [
+      "JavaScript"
+     ]
+    },
+    {
+     "repo": "yushui2022/Moltskin-Browser",
+     "url": "https://github.com/yushui2022/Moltskin-Browser",
+     "stars_added": 503,
+     "stars": 3272,
+     "forks": 495,
+     "lang": "Python",
+     "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+     "sources": [
+      "Python"
+     ]
+    },
+    {
+     "repo": "Leonxlnx/taste-skill",
+     "url": "https://github.com/Leonxlnx/taste-skill",
+     "stars_added": 491,
+     "stars": 136034,
+     "forks": 9261,
+     "lang": "JavaScript",
+     "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+     "sources": [
+      "JavaScript"
+     ]
+    },
+    {
+     "repo": "Ebony-Vinyl/dsh-our-free-model",
+     "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+     "stars_added": 444,
+     "stars": 103953,
+     "forks": 3055,
+     "lang": "JavaScript",
+     "desc": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+     "sources": [
+      "JavaScript"
+     ]
+    },
+    {
+     "repo": "jub0t/Concat",
+     "url": "https://github.com/jub0t/Concat",
+     "stars_added": 427,
+     "stars": 31223,
+     "forks": 3804,
+     "lang": "Rust",
+     "desc": "The open-source CapCut alternative (with MCP).",
+     "sources": [
+      "Rust"
+     ]
+    },
+    {
+     "repo": "infiniflow/ragflow",
+     "url": "https://github.com/infiniflow/ragflow",
+     "stars_added": 421,
+     "stars": 97496,
+     "forks": 11958,
+     "lang": "Go",
+     "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+     "sources": [
+      "Go"
+     ]
+    },
+    {
+     "repo": "bytedance/deer-flow",
+     "url": "https://github.com/bytedance/deer-flow",
+     "stars_added": 376,
+     "stars": 88440,
+     "forks": 12671,
+     "lang": "Python",
+     "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+     "sources": [
+      "all",
+      "Python"
+     ]
+    },
+    {
+     "repo": "google/osv-scanner",
+     "url": "https://github.com/google/osv-scanner",
+     "stars_added": 358,
+     "stars": 12349,
+     "forks": 965,
+     "lang": "Go",
+     "desc": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+     "sources": [
+      "Go"
+     ]
+    },
+    {
+     "repo": "unslothai/unsloth",
+     "url": "https://github.com/unslothai/unsloth",
+     "stars_added": 336,
+     "stars": 86305,
+     "forks": 8109,
+     "lang": "Python",
+     "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+     "sources": [
+      "Python"
+     ]
+    },
+    {
+     "repo": "shinyobjectz/raea",
+     "url": "https://github.com/shinyobjectz/raea",
+     "stars_added": 318,
+     "stars": 9915,
+     "forks": 706,
+     "lang": "TypeScript",
+     "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+     "sources": [
+      "all",
+      "TypeScript"
+     ]
+    }
+   ]
+  },
+  "weekly": {
+   "label": "本周热门",
+   "items": [
+    {
+     "repo": "stablyai/orca",
+     "url": "https://github.com/stablyai/orca",
+     "stars_added": 18267,
+     "stars": 228805,
+     "forks": 14986,
+     "lang": "TypeScript",
+     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+     "sources": [
+      "TypeScript"
+     ]
+    },
+    {
+     "repo": "ccch1mneyyy/dsh-Go",
+     "url": "https://github.com/ccch1mneyyy/dsh-Go",
+     "stars_added": 13294,
+     "stars": 87843,
+     "forks": 3618,
+     "lang": "Dart",
+     "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+     "sources": [
+      "all",
+      "Dart"
+     ]
+    },
+    {
+     "repo": "Ray-lea/Argus",
+     "url": "https://github.com/Ray-lea/Argus",
+     "stars_added": 10673,
+     "stars": 46897,
+     "forks": 1491,
+     "lang": "Rust",
+     "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+     "sources": [
+      "Rust"
+     ]
+    },
+    {
+     "repo": "BitterSecurity/Decepticon",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "stars_added": 9499,
+     "stars": 33410,
+     "forks": 5909,
+     "lang": "Python",
+     "desc": "Autonomous Hacking Agent for Red Team",
+     "sources": [
+      "all",
+      "Python"
+     ]
+    },
+    {
+     "repo": "BaaRai/ARTEX",
+     "url": "https://github.com/BaaRai/ARTEX",
+     "stars_added": 9366,
+     "stars": 61227,
+     "forks": 22102,
+     "lang": "Go",
+     "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+     "sources": [
+      "Go"
+     ]
+    },
+    {
+     "repo": "pingdotgg/t3code",
+     "url": "https://github.com/pingdotgg/t3code",
+     "stars_added": 8905,
+     "stars": 119797,
+     "forks": 19449,
+     "lang": "TypeScript",
+     "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+     "sources": [
+      "TypeScript"
+     ]
+    },
+    {
+     "repo": "0x0funky/agent-sprite-forge",
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "stars_added": 8531,
+     "stars": 16251,
+     "forks": 1319,
+     "lang": "Python",
+     "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+     "sources": [
+      "all",
+      "Python"
+     ]
+    },
+    {
+     "repo": "Panniantong/Agent-Reach",
+     "url": "https://github.com/Panniantong/Agent-Reach",
+     "stars_added": 8475,
+     "stars": 131894,
+     "forks": 11841,
+     "lang": "Python",
+     "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+     "sources": [
+      "all",
+      "Python"
+     ]
+    },
+    {
+     "repo": "Thysrael/Horizon",
+     "url": "https://github.com/Thysrael/Horizon",
+     "stars_added": 8402,
+     "stars": 25068,
+     "forks": 3210,
+     "lang": "Python",
+     "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+     "sources": [
+      "all",
+      "Python"
+     ]
+    },
+    {
+     "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+     "stars_added": 8164,
+     "stars": 177549,
+     "forks": 18325,
+     "lang": "Python",
+     "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+     "sources": [
+      "all",
+      "Python"
+     ]
+    },
+    {
+     "repo": "HeyPuter/everything",
+     "url": "https://github.com/HeyPuter/everything",
+     "stars_added": 7817,
+     "stars": 19385,
+     "forks": 1840,
+     "lang": "JavaScript",
+     "desc": "We're rebuilding and open-sourcing the world’s software from scratch.",
+     "sources": [
+      "JavaScript"
+     ]
+    },
+    {
+     "repo": "kalil0321/reverse-api-engineer",
+     "url": "https://github.com/kalil0321/reverse-api-engineer",
+     "stars_added": 7424,
+     "stars": 17614,
+     "forks": 1629,
+     "lang": "Python",
+     "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+     "sources": [
+      "all",
+      "Python"
+     ]
+    },
+    {
+     "repo": "mattpocock/skills",
+     "url": "https://github.com/mattpocock/skills",
+     "stars_added": 6994,
+     "stars": 363902,
+     "forks": 30781,
+     "lang": "Shell",
+     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+     "sources": [
+      "Shell"
+     ]
+    },
+    {
+     "repo": "cursor/plugins",
+     "url": "https://github.com/cursor/plugins",
+     "stars_added": 6279,
+     "stars": 34075,
+     "forks": 3633,
+     "lang": "TypeScript",
+     "desc": "Cursor plugin specification and official plugins",
+     "sources": [
+      "TypeScript"
+     ]
+    },
+    {
+     "repo": "affaan-m/ECC",
+     "url": "https://github.com/affaan-m/ECC",
+     "stars_added": 5193,
+     "stars": 332827,
+     "forks": 48416,
+     "lang": "JavaScript",
+     "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+     "sources": [
+      "JavaScript"
+     ]
+    },
+    {
+     "repo": "opendatalab/MinerU",
+     "url": "https://github.com/opendatalab/MinerU",
+     "stars_added": 4706,
+     "stars": 90794,
+     "forks": 7289,
+     "lang": "Python",
+     "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+     "sources": [
+      "all",
+      "Python"
+     ]
+    },
+    {
+     "repo": "Leonxlnx/cinetic",
+     "url": "https://github.com/Leonxlnx/cinetic",
+     "stars_added": 4689,
+     "stars": 17085,
+     "forks": 1109,
+     "lang": "TypeScript",
+     "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+     "sources": [
+      "all",
+      "TypeScript"
+     ]
+    },
+    {
+     "repo": "heygen-com/hyperframes",
+     "url": "https://github.com/heygen-com/hyperframes",
+     "stars_added": 4361,
+     "stars": 117781,
+     "forks": 11545,
+     "lang": "TypeScript",
+     "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+     "sources": [
+      "TypeScript"
+     ]
+    },
+    {
+     "repo": "future-agi/future-agi",
+     "url": "https://github.com/future-agi/future-agi",
+     "stars_added": 4219,
+     "stars": 8524,
+     "forks": 845,
+     "lang": "Python",
+     "desc": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+     "sources": [
+      "Python"
+     ]
+    },
+    {
+     "repo": "thesysdev/openui",
+     "url": "https://github.com/thesysdev/openui",
+     "stars_added": 3910,
+     "stars": 29261,
+     "forks": 1885,
+     "lang": "TypeScript",
+     "desc": "The Open Standard for Generative UI",
+     "sources": [
+      "TypeScript"
+     ]
+    },
+    {
+     "repo": "physicsdolphin/nv-uefi-unlocker",
+     "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+     "stars_added": 3749,
+     "stars": 8183,
+     "forks": 573,
+     "lang": "Rust",
+     "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+     "sources": [
+      "Rust"
+     ]
+    },
+    {
+     "repo": "NVIDIA/NOCA",
+     "url": "https://github.com/NVIDIA/NOCA",
+     "stars_added": 3393,
+     "stars": 15307,
+     "forks": 1403,
+     "lang": "Python",
+     "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+     "sources": [
+      "Python"
+     ]
+    },
+    {
+     "repo": "google-gemini/demolab",
+     "url": "https://github.com/google-gemini/demolab",
+     "stars_added": 3219,
+     "stars": 12332,
+     "forks": 760,
+     "lang": "JavaScript",
+     "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+     "sources": [
+      "JavaScript"
+     ]
+    },
+    {
+     "repo": "sergebulaev/linkedin-skills",
+     "url": "https://github.com/sergebulaev/linkedin-skills",
+     "stars_added": 2947,
+     "stars": 9838,
+     "forks": 1243,
+     "lang": "Python",
+     "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+     "sources": [
+      "all",
+      "Python"
+     ]
+    }
+   ]
+  }
+ }
+}

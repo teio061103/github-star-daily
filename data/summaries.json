@@ -1,0 +1,202 @@
+{
+  "0x0funky/agent-sprite-forge": {
+    "domain": "media",
+    "tags": ["2D 游戏美术", "Agent 技能", "Claude Code"],
+    "summary": "给编程 Agent 用的 2D 游戏美术技能包：描述需求即可生成角色、动作、地图，甚至可直接在浏览器里玩的完整小游戏，支持 8 种画风，不用另配 API Key。"
+  },
+  "BaaRai/ARTEX": {
+    "domain": "security",
+    "tags": ["渗透测试", "多智能体", "自托管"],
+    "summary": "自托管的自主渗透测试系统：规划者拆解目标、多个 Agent 调用真实安全工具执行，每个漏洞结论都和能证明它的资产与 HTTP 流量绑定在一起，方便复核。"
+  },
+  "BitterSecurity/Decepticon": {
+    "domain": "security",
+    "tags": ["红队", "自主攻击", "Docker"],
+    "summary": "面向红队的自主黑客 Agent，从侦察到利用全流程自动推进，一条命令即可完成 Docker 部署，也支持接入 Claude Code / Codex 作为插件使用。"
+  },
+  "Ebony-Vinyl/dsh-our-free-model": {
+    "domain": "tool",
+    "tags": ["模型网关", "免费模型", "多工具复用"],
+    "summary": "本地模型网关：把免费模型、已有账号和各家的 API Key 统一成一套配置，让 Codex、Claude Code、Gemini CLI 等工具共用，装完即可免费调用 Kimi、DeepSeek 等前沿模型。"
+  },
+  "HeyPuter/everything": {
+    "domain": "tool",
+    "tags": ["开源替代", "应用集合", "Monorepo"],
+    "summary": "「把全世界的软件重做一遍并开源」的巨型仓库：从 Office、Slack 到 Photoshop、AutoCAD，按类别重新实现闭源软件的免费开源替代品。"
+  },
+  "Leonxlnx/cinetic": {
+    "domain": "media",
+    "tags": ["动效设计", "视频生成", "Agent 技能"],
+    "summary": "给编程 Agent 的动效设计技能：丢给它一段产品发布或功能演示的需求，它会写脚本、做动画、卡点配乐并检查导出，产出可直接发布的宣传片和可以继续修改的代码。"
+  },
+  "Leonxlnx/taste-skill": {
+    "domain": "media",
+    "tags": ["设计审美", "前端", "Agent 技能"],
+    "summary": "让编程 Agent 有「审美」的设计技能：给出需求和素材后，它会挑版式、写文案，还会到浏览器里检查成品，专治 AI 生成的网页千篇一律。"
+  },
+  "NVIDIA/NOCA": {
+    "domain": "ai-agent",
+    "tags": ["Computer Use", "评测", "沙箱"],
+    "summary": "NVIDIA 的开源研究工具包，用来评测 AI 智能体跨桌面、浏览器和终端「安全地用电脑」的能力：可配置隔离沙箱、切换规划与执行的模型，并回放每一步操作。"
+  },
+  "NousResearch/hermes-agent": {
+    "domain": "ai-agent",
+    "tags": ["个人助理", "长期记忆", "终端 TUI"],
+    "summary": "Nous Research 开源的自我改进 Agent：记住你的偏好、检索历史对话、把复杂任务沉淀成可复用的技能；可在本机或服务器运行、手机上接着聊，且模型自由切换不锁定。"
+  },
+  "OpenBMB/VoxCPM": {
+    "domain": "model",
+    "tags": ["语音合成", "TTS", "多语言"],
+    "summary": "面壁智能开源的无分词器语音合成模型 VoxCPM2（20 亿参数、200 万小时语料）：支持 30 种语言、自定义音色设计和可控声音克隆，合成语音更自然。"
+  },
+  "Panniantong/Agent-Reach": {
+    "domain": "ai-agent",
+    "tags": ["社媒读内容", "技能", "本地安装"],
+    "summary": "让 AI Agent 真正「读懂」小红书、B 站、YouTube、Reddit 等平台内容的技能：不止搜标题，本地一行命令就能装进 Claude Code、Codex、Cursor 等常用工具。"
+  },
+  "Ray-lea/Argus": {
+    "domain": "system",
+    "tags": ["Windows", "任务管理器", "Rust"],
+    "summary": "用 Rust 写的现代 Windows 任务管理器：页面切换和排序比系统自带快数倍，默认保留 30 天资源历史，还能看 CPU 温度、功耗、磁盘健康以及文件和端口占用。"
+  },
+  "Thysrael/Horizon": {
+    "domain": "tool",
+    "tags": ["新闻雷达", "每日简报", "中英双语"],
+    "summary": "个人专属的 AI 新闻雷达：每天自动抓取、筛选、总结成中英文简报，把噪音过滤掉，只留下你关心的信号。"
+  },
+  "affaan-m/ECC": {
+    "domain": "ai-agent",
+    "tags": ["Agent 优化", "工程化", "安全"],
+    "summary": "面向 Agent 的框架性能优化与工程化方案：通过技能、规则、记忆等模块，提升 Claude Code 等编码 Agent 的稳定性和产出质量。"
+  },
+  "bytedance/deer-flow": {
+    "domain": "ai-agent",
+    "tags": ["深度研究", "多子 Agent", "字节开源"],
+    "summary": "字节开源的超级 Agent 框架（Deep Exploration and Efficient Research Flow）：用子 Agent、记忆、沙箱和可扩展技能，编排长时间、多步骤的深度研究任务。"
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "domain": "tool",
+    "tags": ["移动端", "多平台客户端", "多 Agent 共用"],
+    "summary": "把 DeepSeek Harness、Claude Code、Codex 等一众编码 Agent 装进口袋的跨平台客户端：Android / iOS / 鸿蒙 / Windows / macOS / Linux 全支持，一套 API Key 共用，还能 SSH 连远程机器。"
+  },
+  "coreyhaines31/marketingskills": {
+    "domain": "ai-agent",
+    "tags": ["营销", "增长", "文案"],
+    "summary": "面向技术型营销人和创始人的 AI 技能包：让编码 Agent 帮你做转化率优化、文案写作、SEO、数据分析和增长实验，兼容 Claude Code、Codex、Cursor 等。"
+  },
+  "cursor/plugins": {
+    "domain": "ai-agent",
+    "tags": ["Cursor", "官方插件"],
+    "summary": "Cursor 官方插件仓库：收录针对热门开发工具、框架和 SaaS 产品的插件（如教学辅助、持续学习），每个插件是独立目录并自带 plugin.json 清单。"
+  },
+  "firecrawl/firecrawl": {
+    "domain": "data",
+    "tags": ["网页抓取", "Markdown", "Agent 工具"],
+    "summary": "给 Agent 用的网页知识基础设施：搜索、抓取任意页面并转成干净的 Markdown，还提供数据源检索；有本地版、自托管服务端和多种 SDK，一个 Key 接入现有工具。"
+  },
+  "future-agi/future-agi": {
+    "domain": "ai-agent",
+    "tags": ["评测", "可观测", "自托管"],
+    "summary": "让 Agent 自我改进的开源基础设施：把运行轨迹、评测和模拟结果变成对 Agent 的持续改进循环，支持云端或自托管，并提供多语言 SDK。"
+  },
+  "google-gemini/demolab": {
+    "domain": "ai-agent",
+    "tags": ["Gemini", "技能库", "前端 Demo"],
+    "summary": "Gemini 团队开源的 Agent 技能库：包含深度研究（多子 Agent 并行检索与验证）等创意、前端和实验类技能，给编码 Agent 提供可复用的手艺与设计指导。"
+  },
+  "google/osv-scanner": {
+    "domain": "security",
+    "tags": ["依赖扫描", "漏洞库", "CI"],
+    "summary": "Google 的依赖漏洞扫描器：基于 OSV 漏洞库，检查项目依赖（覆盖多种包管理器和锁定文件）中已知的安全漏洞，官方维护，可直接接入 CI。"
+  },
+  "heygen-com/hyperframes": {
+    "domain": "media",
+    "tags": ["AI 视频编辑", "HTML 渲染", "开源"],
+    "summary": "HeyGen 开源的 AI 视频编辑器：描述一段视频或用现成素材，得到逐帧可改的工程；底层把 HTML/CSS/JS 渲染成确定性的 MP4，对 Agent 友好。"
+  },
+  "infiniflow/ragflow": {
+    "domain": "data",
+    "tags": ["RAG", "知识库", "可本地部署"],
+    "summary": "开源 RAG 引擎：把深度文档解析、检索增强生成和 Agent 能力结合起来，为 LLM 提供上下文层，支持本地部署和多种模型接入。"
+  },
+  "jub0t/Concat": {
+    "domain": "media",
+    "tags": ["视频剪辑", "跨平台", "MCP"],
+    "summary": "免费开源的剪映（CapCut）替代品：支持 Windows / Mac / Linux / Android，并带有 MCP 接口，可以让 AI Agent 直接驱动剪辑。"
+  },
+  "kalil0321/reverse-api-engineer": {
+    "domain": "tool",
+    "tags": ["逆向", "API 客户端", "爬虫"],
+    "summary": "把没有 API 的网站逆向成带类型的 API 客户端：它读取页面背后的请求，用你指定的语言写出客户端并验证是否可用，敏感凭证默认对模型隐藏。"
+  },
+  "mattpocock/skills": {
+    "domain": "ai-agent",
+    "tags": ["工程实践", "技能集", "TypeScript"],
+    "summary": "TypeScript 社区知名作者 Matt Pocock 开源的日常工程技能集：小巧、可组合、不绑定模型，主打「真工程师」而不是 vibe coding 的开发方式。"
+  },
+  "morluto/rea": {
+    "domain": "security",
+    "tags": ["逆向工程", "二进制分析", "Agent 技能"],
+    "summary": "让编码 Agent 把任意 App、游戏或网站「逆向明白」的技能：从二进制层面分析并解释某个功能如何实现，给出证据，还能帮你复刻到自己的项目里。"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "domain": "media",
+    "tags": ["UI/UX", "设计系统", "Agent 技能"],
+    "summary": "给 AI Agent 的设计智能技能包：跨平台、跨框架生成专业的 UI/UX 方案，并附带设计规范、组件与布局参考。"
+  },
+  "obra/superpowers": {
+    "domain": "ai-agent",
+    "tags": ["开发方法论", "工作流", "多工具适配"],
+    "summary": "一套完整的软件开发方法论技能包：由一组可组合的 skills 加初始指令构成，确保编码 Agent 按流程开发，适配 Claude Code、Codex、Cursor 等十多种工具。"
+  },
+  "opendatalab/MinerU": {
+    "domain": "data",
+    "tags": ["文档解析", "PDF", "Markdown"],
+    "summary": "高精度文档解析工具：把 PDF、Office、扫描件、图片等转成 LLM 可读的 Markdown 或结构化 JSON，能抽取表格、公式、图片，支持长文档分段阅读。"
+  },
+  "pbakaus/impeccable": {
+    "domain": "media",
+    "tags": ["设计审查", "前端", "去 AI 味"],
+    "summary": "给 AI 编程工具的设计水准保障：装进 Agent 后清除「AI 味」、改进现有设计、生成新设计，并用 critique / audit 两个命令自检成品。"
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+    "domain": "system",
+    "tags": ["显卡解锁", "UEFI", "硬件折腾"],
+    "summary": "在驱动加载前从 UEFI 层面解锁被 NVIDIA「刀」掉的显卡规格：打开被屏蔽的 SM 单元、ReBAR、Tensor / RT 阵列，例如把 GTX 1650 恢复成满血 TU106。"
+  },
+  "pingdotgg/t3code": {
+    "domain": "tool",
+    "tags": ["控制台", "移动端", "编码 Agent"],
+    "summary": "开源编码 Agent 控制台：Agent 跑在你自己的机器上，用桌面端、Web 或手机 App 统一对话，回家路上也能审批下一步，可直接用现有订阅或 API Key。"
+  },
+  "sergebulaev/linkedin-skills": {
+    "domain": "ai-agent",
+    "tags": ["LinkedIn", "营销技能", "文案"],
+    "summary": "一套给 Claude Code / Codex 用的 LinkedIn 营销技能（共 12 个）：用你的口吻写帖子、评论和回复，去掉 AI 腔，发布前等你确认。"
+  },
+  "shinyobjectz/raea": {
+    "domain": "media",
+    "tags": ["动效渲染", "视频生成", "本机运行"],
+    "summary": "本机运行的「渲染万物」引擎：让 AI Agent 帮你做视频、广告、动态图形甚至小游戏，你只管说要改什么，一份代码就能渲染出成片。"
+  },
+  "stablyai/orca": {
+    "domain": "ai-agent",
+    "tags": ["Bot 群控", "Slack", "自托管"],
+    "summary": "开源的编码 Agent 群控台：多个 Bot 跑在你自己的 Claude Code / Codex 上，从 Slack、Linear、GitHub 或手机下指令，改完 bug 直接交回一个测试过的 PR。"
+  },
+  "thesysdev/openui": {
+    "domain": "tool",
+    "tags": ["生成式 UI", "流式协议", "多框架"],
+    "summary": "生成式 UI 的开源标准与全栈框架：用一种紧凑的流式语言描述界面，核心与框架无关，官方支持 React / Vue / Svelte / Angular / SwiftUI / Jetpack Compose，还能渲染成 Slack 等聊天消息。"
+  },
+  "unslothai/unsloth": {
+    "domain": "model",
+    "tags": ["本地模型", "微调", "桌面应用"],
+    "summary": "在本地运行和训练模型的首选桌面应用：覆盖 Windows / macOS / Linux，安装即用，同时提供 Notebook 与 Docker，把本地微调的门槛拉到最低。"
+  },
+  "yushui2022/Moltskin-Browser": {
+    "domain": "system",
+    "tags": ["指纹浏览器", "多账号", "环境隔离"],
+    "summary": "基于魔改 Chromium 的开源防关联指纹浏览器：每个窗口有独立的配置文件、指纹、Cookie 和代理，适合多账号运营，也方便给编码 Agent / Playwright 做环境隔离。"
+  }
+}

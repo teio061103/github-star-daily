@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ai-agent",
+    "name": "AI 智能体与 Skills",
+    "emoji": "🤖",
+    "color": "#6d5efc"
+  },
+  {
+    "id": "media",
+    "name": "内容创作与设计",
+    "emoji": "🎨",
+    "color": "#ec4899"
+  },
+  {
+    "id": "data",
+    "name": "数据与文档",
+    "emoji": "📚",
+    "color": "#10b981"
+  },
+  {
+    "id": "model",
+    "name": "模型与推理",
+    "emoji": "🧠",
+    "color": "#0ea5e9"
+  },
+  {
+    "id": "security",
+    "name": "安全与逆向",
+    "emoji": "🛡️",
+    "color": "#ef4444"
+  },
+  {
+    "id": "tool",
+    "name": "开发工具与效率",
+    "emoji": "⚡",
+    "color": "#f59e0b"
+  },
+  {
+    "id": "system",
+    "name": "系统与硬件",
+    "emoji": "🖥️",
+    "color": "#64748b"
+  }
+]
