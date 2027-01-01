@@ -50,13 +50,14 @@ python -m collector.run --date 2027-01-01 --top 24   # 指定期号 / 每榜收�
 - 人工：把新仓库加进 `summaries.json`（`domain` 取 `domains.json` 里的 id），重跑 `python -m collector.build` 即可；
 - 自动：给 `summaries.json` 接一个 LLM（任意 OpenAI 兼容接口）批量生成中文简介与领域，再落盘——这是下一步可以加的 `collector/summarize.py`。
 
-## 四、部署（GitHub Actions + Cloudflare Pages）
+## 四、部署（GitHub Actions 采集 + Cloudflare Pages Git 集成发布）
 
 1. 建一个私有仓库，把本目录整个推上去。
-2. 在 Cloudflare 控制台 → Workers & Pages → Create → Pages → **Direct Upload**，项目名如 `github-star-daily`，得到 `https://github-star-daily.pages.dev`。
-3. 仓库 Settings → Secrets 加 `CLOUDFLARE_API_TOKEN`（权限 Cloudflare Pages: Edit）和 `CLOUDFLARE_ACCOUNT_ID`。
-4. 打开 `.github/workflows/daily.yml` 已配置好：每天 UTC 01:00 跑 `python -m collector.run` → 提交 `data/` `site/` → `wrangler pages deploy site`。
-5. 想私人访问：Cloudflare Zero Trust → Access → 新建 Self-hosted 应用绑定该域名，策略 Allow + 你的邮箱；以后公开只需删掉这个应用。
+2. Cloudflare 控制台 → Workers & Pages → Create → Pages → **From Git repository** → 连接 GitHub 并授权访问该仓库。
+3. 项目配置：Production branch = `main`，Framework preset = `None`，**Build command 留空**，**Build output directory = `site`**。
+4. 保存并部署，得到 `https://<项目名>.pages.dev`。
+5. 之后每次 `daily.yml` 提交新的 `data/` 与 `site/`，Cloudflare 会自动重新发布，不需要任何 API Token。
+6. 想私人访问：Cloudflare Zero Trust → Access → 新建 Self-hosted 应用绑定该域名，策略 Allow + 你的邮箱；以后公开只需删掉这个应用。
 
 ## 五、已知限制
 
