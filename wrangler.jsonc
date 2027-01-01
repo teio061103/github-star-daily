@@ -1,0 +1,9 @@
+{
+  // Cloudflare 构建时执行的 `npx wrangler deploy` 会读这份配置：
+  // 把仓库里的 site/ 目录作为纯静态资源发布，不需要任何构建命令。
+  "name": "github-star-daily",
+  "compatibility_date": "2027-01-01",
+  "assets": {
+    "directory": "./site"
+  }
+}
